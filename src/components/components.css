@@ -1,0 +1,60 @@
+
+.pane {
+    flex: 1;
+    padding: 1em;
+    height: 100%;
+    align-content: center;
+    /* min-height: 90vh; */
+    /* flex-grow: 1; */
+}
+
+.card {
+    margin: auto auto;
+    background: #ffffff;
+    border-radius: 1em;
+    /* width: 80%; */
+    max-width: 90%;
+    height: 50%;
+    padding: 1em 1.5em;
+}
+
+.title {
+    text-align: center;
+    h1 {
+        margin: 0;
+    }
+    p {
+        margin: 0.5em 0;
+    }
+    hr {
+        border: none;
+        border-top: 6px double #1333;
+    }
+}
+
+.contactList {
+    width: 100%;
+    font-size: 1.5em;
+    table {
+        margin: auto;
+        caption {
+            /* display: table-caption; */
+            font-weight: 500;
+        }
+        td {
+            padding: 0 0.5em;
+        }
+        .service {
+            text-align: right;
+        }
+        .user {
+            text-align: left;
+            font-family: monospace;
+        }
+    }
+}
+
+.animIcon {
+    vertical-align: middle;
+    baseline-shift: 0.0625em;
+}

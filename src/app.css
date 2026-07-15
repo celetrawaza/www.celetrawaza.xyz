@@ -1,0 +1,47 @@
+body {
+    background: #d6e8ff;
+    font-family: sans-serif;
+    padding: 0;
+    /* злостные костыли */
+    /* ломает vh/vw */
+    /* zoom: 120%; */
+    font-size: 1.25em;
+}
+
+.content {
+    margin: auto;
+    display: flex;
+    /* grid-template-columns: 1fr 50% 1fr; */
+    justify-content: space-between;
+    align-items: flex-start;
+    /* width: 100%; */
+    /* gap: 10px; */
+    font-size: 1em;
+    flex-direction: row;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.pane.center {
+    flex: 2;
+}
+.align-left {
+    text-align: left;
+}
+.align-center {
+    text-align: center;
+}
+.sarcasm, .hj /* alias */ {
+    text-decoration: line-through rgb(from currentColor r g b / 33%) 0.25em;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    margin: 0.5em 0;
+}
+
+h2 {
+    margin: 0.5em 0;
+}
