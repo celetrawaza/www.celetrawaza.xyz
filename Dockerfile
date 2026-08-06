@@ -8,11 +8,8 @@ COPY . ./
 RUN npm run build
 
 # Runtime
-FROM nginx:alpine
+FROM lipanski/docker-static-website:2.6.0
 
-COPY --from=web-builder /src/dist /usr/share/nginx/html
-COPY ./nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=web-builder /src/dist .
 
-EXPOSE 8080
-
-CMD ["nginx", "-g", "daemon off;"]
+EXPOSE 3000
