@@ -5,7 +5,8 @@ body {
     /* злостные костыли */
     /* ломает vh/vw */
     /* zoom: 120%; */
-    font-size: 1.25em;
+    /* font-size: 16pt; */
+    font-size: 1.5em;
 }
 
 .content {
@@ -13,7 +14,7 @@ body {
     display: flex;
     /* grid-template-columns: 1fr 50% 1fr; */
     justify-content: space-between;
-    align-items: flex-start;
+    /* align-items: flex-start; */
     /* width: 100%; */
     /* gap: 10px; */
     font-size: 1em;
@@ -23,7 +24,7 @@ body {
 }
 
 .pane.center {
-    flex: 2;
+    flex: 3;
 }
 .align-left {
     text-align: left;
@@ -33,6 +34,10 @@ body {
 }
 .sarcasm, .hj /* alias */ {
     text-decoration: line-through rgb(from currentColor r g b / 33%) 0.25em;
+}
+
+.bold {
+    font-weight: bold;
 }
 
 ul {
@@ -47,9 +52,29 @@ h2 {
 }
 
 /* mobile style */
-@media screen and (max-width: 1000px) {
-  .content {
-    flex-direction: column;
-    /* width: 100%; */
-  }
+@media screen and (max-width: 1300px) {
+    body {
+        font-size: 1em;
+    }
+    .content {
+          flex-direction: column;
+        /* width: 100%; */
+    }
+    .pane {
+        min-height: 0;
+    }
+    .pane.left {
+        margin: auto;
+    }
+}
+
+/* animations */
+@keyframes flash-highlight {
+    0% { background-color: transparent; }
+    50% { background-color: #ffeb3b; }
+    100% { background-color: transparent; }
+}
+
+h2:target {
+    animation: flash-highlight 1s ease-out;
 }
